@@ -1,0 +1,21 @@
+# Urban Litter Patterns – Advanced ML course project
+# Tested on Python 3.11 (Windows / Anaconda compatible). Install with:
+#   python -m pip install -r requirements.txt
+
+# --- Core data & math ---
+numpy==2.4.6
+pandas==3.1.2
+scipy==1.17.1
+
+# --- Machine learning ---
+scikit-learn==1.9.1
+
+# --- Plotting ---
+matplotlib==3.11.2
+
+# --- Needed at runtime by pandas ---
+openpyxl==3.1.5      # pd.read_excel for the .xlsx dataset
+jinja2==3.1.6        # DataFrame.style (Kruskal-Wallis table in 1.9b)
+
+# --- Running the notebook ---
+ipykernel==7.4.0
