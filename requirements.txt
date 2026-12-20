@@ -1,4 +1,4 @@
-# Urban Litter Patterns – Advanced ML course project
+# Urban Litter Patterns – Data Mining 2026 course project
 # Tested on Python 3.11 (Windows / Anaconda compatible). Install with:
 #   python -m pip install -r requirements.txt
 
@@ -9,6 +9,8 @@ scipy==1.17.1
 
 # --- Machine learning ---
 scikit-learn==1.9.1
+xgboost==3.2.0              # Stage 4: XGBoost classifier (latest version that supports Python 3.11)
+imbalanced-learn==0.14.2    # Stage 5: SMOTE inside a pipeline
 
 # --- Plotting ---
 matplotlib==3.11.2
